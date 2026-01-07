@@ -1,0 +1,778 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		74E2F40B2F0EBBCB0077B7C4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 74E2F4012F0EBBCB0077B7C4 /* Assets.xcassets */; };
+		74E2F40D2F0EBBCB0077B7C4 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74E2F4052F0EBBCB0077B7C4 /* LaunchScreen.storyboard */; };
+		74E2F40E2F0EBBCB0077B7C4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74E2F4072F0EBBCB0077B7C4 /* Main.storyboard */; };
+		74E2F40F2F0EBBCB0077B7C4 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3C22F0EBBCB0077B7C4 /* AppCoordinator.swift */; };
+		74E2F4102F0EBBCB0077B7C4 /* DailyChargeEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3C42F0EBBCB0077B7C4 /* DailyChargeEntity+CoreDataClass.swift */; };
+		74E2F4112F0EBBCB0077B7C4 /* DailyChargeEntity+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3C52F0EBBCB0077B7C4 /* DailyChargeEntity+CoreDataProperties.swift */; };
+		74E2F4122F0EBBCB0077B7C4 /* GoalEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3C62F0EBBCB0077B7C4 /* GoalEntity+CoreDataClass.swift */; };
+		74E2F4132F0EBBCB0077B7C4 /* GoalEntity+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3C72F0EBBCB0077B7C4 /* GoalEntity+CoreDataProperties.swift */; };
+		74E2F4142F0EBBCB0077B7C4 /* BullChargeModel.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3C92F0EBBCB0077B7C4 /* BullChargeModel.xcdatamodeld */; };
+		74E2F4152F0EBBCB0077B7C4 /* CoreDataStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3CA2F0EBBCB0077B7C4 /* CoreDataStack.swift */; };
+		74E2F4162F0EBBCB0077B7C4 /* DataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3CB2F0EBBCB0077B7C4 /* DataService.swift */; };
+		74E2F4172F0EBBCB0077B7C4 /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3CD2F0EBBCB0077B7C4 /* Achievement.swift */; };
+		74E2F4182F0EBBCB0077B7C4 /* Challenge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3CE2F0EBBCB0077B7C4 /* Challenge.swift */; };
+		74E2F4192F0EBBCB0077B7C4 /* DailyCharge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3CF2F0EBBCB0077B7C4 /* DailyCharge.swift */; };
+		74E2F41A2F0EBBCB0077B7C4 /* Goal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3D02F0EBBCB0077B7C4 /* Goal.swift */; };
+		74E2F41B2F0EBBCB0077B7C4 /* Statistics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3D12F0EBBCB0077B7C4 /* Statistics.swift */; };
+		74E2F41C2F0EBBCB0077B7C4 /* UserLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3D22F0EBBCB0077B7C4 /* UserLevel.swift */; };
+		74E2F41D2F0EBBCB0077B7C4 /* BullAnimationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3D42F0EBBCB0077B7C4 /* BullAnimationEngine.swift */; };
+		74E2F41E2F0EBBCB0077B7C4 /* ChargeCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3D52F0EBBCB0077B7C4 /* ChargeCalculator.swift */; };
+		74E2F41F2F0EBBCB0077B7C4 /* GameService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3D62F0EBBCB0077B7C4 /* GameService.swift */; };
+		74E2F4202F0EBBCB0077B7C4 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3D72F0EBBCB0077B7C4 /* NotificationService.swift */; };
+		74E2F4212F0EBBCB0077B7C4 /* StatisticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3D82F0EBBCB0077B7C4 /* StatisticsService.swift */; };
+		74E2F4222F0EBBCB0077B7C4 /* ColorPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3DA2F0EBBCB0077B7C4 /* ColorPalette.swift */; };
+		74E2F4232F0EBBCB0077B7C4 /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3DD2F0EBBCB0077B7C4 /* AchievementsView.swift */; };
+		74E2F4242F0EBBCB0077B7C4 /* AchievementsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3DE2F0EBBCB0077B7C4 /* AchievementsViewModel.swift */; };
+		74E2F4252F0EBBCB0077B7C4 /* ChallengesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3E02F0EBBCB0077B7C4 /* ChallengesView.swift */; };
+		74E2F4262F0EBBCB0077B7C4 /* ChallengesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3E12F0EBBCB0077B7C4 /* ChallengesViewModel.swift */; };
+		74E2F4272F0EBBCB0077B7C4 /* DailyCheckInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3E32F0EBBCB0077B7C4 /* DailyCheckInView.swift */; };
+		74E2F4282F0EBBCB0077B7C4 /* DailyCheckInViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3E42F0EBBCB0077B7C4 /* DailyCheckInViewModel.swift */; };
+		74E2F4292F0EBBCB0077B7C4 /* BullChargeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3E62F0EBBCB0077B7C4 /* BullChargeView.swift */; };
+		74E2F42A2F0EBBCB0077B7C4 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3E72F0EBBCB0077B7C4 /* DashboardView.swift */; };
+		74E2F42B2F0EBBCB0077B7C4 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3E82F0EBBCB0077B7C4 /* DashboardViewModel.swift */; };
+		74E2F42C2F0EBBCB0077B7C4 /* GoalCreatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3EA2F0EBBCB0077B7C4 /* GoalCreatorView.swift */; };
+		74E2F42D2F0EBBCB0077B7C4 /* GoalCreatorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3EB2F0EBBCB0077B7C4 /* GoalCreatorViewModel.swift */; };
+		74E2F42E2F0EBBCB0077B7C4 /* GoalDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3ED2F0EBBCB0077B7C4 /* GoalDetailView.swift */; };
+		74E2F42F2F0EBBCB0077B7C4 /* GoalListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3EF2F0EBBCB0077B7C4 /* GoalListView.swift */; };
+		74E2F4302F0EBBCB0077B7C4 /* GoalListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3F02F0EBBCB0077B7C4 /* GoalListViewModel.swift */; };
+		74E2F4312F0EBBCB0077B7C4 /* CheckLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3F22F0EBBCB0077B7C4 /* CheckLink.swift */; };
+		74E2F4322F0EBBCB0077B7C4 /* InternetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3F32F0EBBCB0077B7C4 /* InternetViewController.swift */; };
+		74E2F4332F0EBBCB0077B7C4 /* LoaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3F42F0EBBCB0077B7C4 /* LoaderViewController.swift */; };
+		74E2F4342F0EBBCB0077B7C4 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3F62F0EBBCB0077B7C4 /* OnboardingView.swift */; };
+		74E2F4352F0EBBCB0077B7C4 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3F82F0EBBCB0077B7C4 /* SettingsView.swift */; };
+		74E2F4362F0EBBCB0077B7C4 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3FA2F0EBBCB0077B7C4 /* StatisticsView.swift */; };
+		74E2F4372F0EBBCB0077B7C4 /* StatisticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3FB2F0EBBCB0077B7C4 /* StatisticsViewModel.swift */; };
+		74E2F4382F0EBBCB0077B7C4 /* VictoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F3FD2F0EBBCB0077B7C4 /* VictoryView.swift */; };
+		74E2F4392F0EBBCB0077B7C4 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F4002F0EBBCB0077B7C4 /* AppDelegate.swift */; };
+		74E2F43A2F0EBBCB0077B7C4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F4022F0EBBCB0077B7C4 /* ContentView.swift */; };
+		74E2F43B2F0EBBCB0077B7C4 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F4082F0EBBCB0077B7C4 /* SceneDelegate.swift */; };
+		74E2F43C2F0EBBCB0077B7C4 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E2F4092F0EBBCB0077B7C4 /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3CD714CF955BFBABA590997D /* Pods_BullCharge.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BullCharge.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5821ED212BB1DEACB9E088E7 /* Pods-BullCharge.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BullCharge.debug.xcconfig"; path = "Target Support Files/Pods-BullCharge/Pods-BullCharge.debug.xcconfig"; sourceTree = "<group>"; };
+		74E2F2352F0E59C70077B7C4 /* BullCharge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BullCharge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		74E2F3C22F0EBBCB0077B7C4 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		74E2F3C42F0EBBCB0077B7C4 /* DailyChargeEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DailyChargeEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
+		74E2F3C52F0EBBCB0077B7C4 /* DailyChargeEntity+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DailyChargeEntity+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		74E2F3C62F0EBBCB0077B7C4 /* GoalEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GoalEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
+		74E2F3C72F0EBBCB0077B7C4 /* GoalEntity+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GoalEntity+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		74E2F3CA2F0EBBCB0077B7C4 /* CoreDataStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataStack.swift; sourceTree = "<group>"; };
+		74E2F3CB2F0EBBCB0077B7C4 /* DataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataService.swift; sourceTree = "<group>"; };
+		74E2F3CD2F0EBBCB0077B7C4 /* Achievement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Achievement.swift; sourceTree = "<group>"; };
+		74E2F3CE2F0EBBCB0077B7C4 /* Challenge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Challenge.swift; sourceTree = "<group>"; };
+		74E2F3CF2F0EBBCB0077B7C4 /* DailyCharge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyCharge.swift; sourceTree = "<group>"; };
+		74E2F3D02F0EBBCB0077B7C4 /* Goal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Goal.swift; sourceTree = "<group>"; };
+		74E2F3D12F0EBBCB0077B7C4 /* Statistics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Statistics.swift; sourceTree = "<group>"; };
+		74E2F3D22F0EBBCB0077B7C4 /* UserLevel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserLevel.swift; sourceTree = "<group>"; };
+		74E2F3D42F0EBBCB0077B7C4 /* BullAnimationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BullAnimationEngine.swift; sourceTree = "<group>"; };
+		74E2F3D52F0EBBCB0077B7C4 /* ChargeCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChargeCalculator.swift; sourceTree = "<group>"; };
+		74E2F3D62F0EBBCB0077B7C4 /* GameService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameService.swift; sourceTree = "<group>"; };
+		74E2F3D72F0EBBCB0077B7C4 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		74E2F3D82F0EBBCB0077B7C4 /* StatisticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsService.swift; sourceTree = "<group>"; };
+		74E2F3DA2F0EBBCB0077B7C4 /* ColorPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorPalette.swift; sourceTree = "<group>"; };
+		74E2F3DD2F0EBBCB0077B7C4 /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
+		74E2F3DE2F0EBBCB0077B7C4 /* AchievementsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsViewModel.swift; sourceTree = "<group>"; };
+		74E2F3E02F0EBBCB0077B7C4 /* ChallengesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengesView.swift; sourceTree = "<group>"; };
+		74E2F3E12F0EBBCB0077B7C4 /* ChallengesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengesViewModel.swift; sourceTree = "<group>"; };
+		74E2F3E32F0EBBCB0077B7C4 /* DailyCheckInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyCheckInView.swift; sourceTree = "<group>"; };
+		74E2F3E42F0EBBCB0077B7C4 /* DailyCheckInViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyCheckInViewModel.swift; sourceTree = "<group>"; };
+		74E2F3E62F0EBBCB0077B7C4 /* BullChargeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BullChargeView.swift; sourceTree = "<group>"; };
+		74E2F3E72F0EBBCB0077B7C4 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		74E2F3E82F0EBBCB0077B7C4 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		74E2F3EA2F0EBBCB0077B7C4 /* GoalCreatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalCreatorView.swift; sourceTree = "<group>"; };
+		74E2F3EB2F0EBBCB0077B7C4 /* GoalCreatorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalCreatorViewModel.swift; sourceTree = "<group>"; };
+		74E2F3ED2F0EBBCB0077B7C4 /* GoalDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalDetailView.swift; sourceTree = "<group>"; };
+		74E2F3EF2F0EBBCB0077B7C4 /* GoalListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalListView.swift; sourceTree = "<group>"; };
+		74E2F3F02F0EBBCB0077B7C4 /* GoalListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalListViewModel.swift; sourceTree = "<group>"; };
+		74E2F3F22F0EBBCB0077B7C4 /* CheckLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckLink.swift; sourceTree = "<group>"; };
+		74E2F3F32F0EBBCB0077B7C4 /* InternetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternetViewController.swift; sourceTree = "<group>"; };
+		74E2F3F42F0EBBCB0077B7C4 /* LoaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoaderViewController.swift; sourceTree = "<group>"; };
+		74E2F3F62F0EBBCB0077B7C4 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		74E2F3F82F0EBBCB0077B7C4 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		74E2F3FA2F0EBBCB0077B7C4 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		74E2F3FB2F0EBBCB0077B7C4 /* StatisticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsViewModel.swift; sourceTree = "<group>"; };
+		74E2F3FD2F0EBBCB0077B7C4 /* VictoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VictoryView.swift; sourceTree = "<group>"; };
+		74E2F4002F0EBBCB0077B7C4 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		74E2F4012F0EBBCB0077B7C4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		74E2F4022F0EBBCB0077B7C4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		74E2F4032F0EBBCB0077B7C4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		74E2F4042F0EBBCB0077B7C4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		74E2F4062F0EBBCB0077B7C4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		74E2F4082F0EBBCB0077B7C4 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		74E2F4092F0EBBCB0077B7C4 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		9AA03DA4FE00B5A22B5A5B34 /* Pods-BullCharge.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BullCharge.release.xcconfig"; path = "Target Support Files/Pods-BullCharge/Pods-BullCharge.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		74E2F2322F0E59C70077B7C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5BFFD38D85074CED3E327F7C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3CD714CF955BFBABA590997D /* Pods_BullCharge.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		74E2F22C2F0E59C70077B7C4 = {
+			isa = PBXGroup;
+			children = (
+				74E2F40A2F0EBBCB0077B7C4 /* BullCharge */,
+				74E2F2362F0E59C70077B7C4 /* Products */,
+				90E6A25420140626463A55FB /* Pods */,
+				5BFFD38D85074CED3E327F7C /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		74E2F2362F0E59C70077B7C4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F2352F0E59C70077B7C4 /* BullCharge.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		74E2F3C32F0EBBCB0077B7C4 /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3C22F0EBBCB0077B7C4 /* AppCoordinator.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
+		74E2F3C82F0EBBCB0077B7C4 /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3C42F0EBBCB0077B7C4 /* DailyChargeEntity+CoreDataClass.swift */,
+				74E2F3C52F0EBBCB0077B7C4 /* DailyChargeEntity+CoreDataProperties.swift */,
+				74E2F3C62F0EBBCB0077B7C4 /* GoalEntity+CoreDataClass.swift */,
+				74E2F3C72F0EBBCB0077B7C4 /* GoalEntity+CoreDataProperties.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		74E2F3CC2F0EBBCB0077B7C4 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3C82F0EBBCB0077B7C4 /* Entities */,
+				74E2F3C92F0EBBCB0077B7C4 /* BullChargeModel.xcdatamodeld */,
+				74E2F3CA2F0EBBCB0077B7C4 /* CoreDataStack.swift */,
+				74E2F3CB2F0EBBCB0077B7C4 /* DataService.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		74E2F3D32F0EBBCB0077B7C4 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3CD2F0EBBCB0077B7C4 /* Achievement.swift */,
+				74E2F3CE2F0EBBCB0077B7C4 /* Challenge.swift */,
+				74E2F3CF2F0EBBCB0077B7C4 /* DailyCharge.swift */,
+				74E2F3D02F0EBBCB0077B7C4 /* Goal.swift */,
+				74E2F3D12F0EBBCB0077B7C4 /* Statistics.swift */,
+				74E2F3D22F0EBBCB0077B7C4 /* UserLevel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		74E2F3D92F0EBBCB0077B7C4 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3D42F0EBBCB0077B7C4 /* BullAnimationEngine.swift */,
+				74E2F3D52F0EBBCB0077B7C4 /* ChargeCalculator.swift */,
+				74E2F3D62F0EBBCB0077B7C4 /* GameService.swift */,
+				74E2F3D72F0EBBCB0077B7C4 /* NotificationService.swift */,
+				74E2F3D82F0EBBCB0077B7C4 /* StatisticsService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		74E2F3DB2F0EBBCB0077B7C4 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3DA2F0EBBCB0077B7C4 /* ColorPalette.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		74E2F3DC2F0EBBCB0077B7C4 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3CC2F0EBBCB0077B7C4 /* Data */,
+				74E2F3D32F0EBBCB0077B7C4 /* Models */,
+				74E2F3D92F0EBBCB0077B7C4 /* Services */,
+				74E2F3DB2F0EBBCB0077B7C4 /* Utilities */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		74E2F3DF2F0EBBCB0077B7C4 /* Achievements */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3DD2F0EBBCB0077B7C4 /* AchievementsView.swift */,
+				74E2F3DE2F0EBBCB0077B7C4 /* AchievementsViewModel.swift */,
+			);
+			path = Achievements;
+			sourceTree = "<group>";
+		};
+		74E2F3E22F0EBBCB0077B7C4 /* Challenges */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3E02F0EBBCB0077B7C4 /* ChallengesView.swift */,
+				74E2F3E12F0EBBCB0077B7C4 /* ChallengesViewModel.swift */,
+			);
+			path = Challenges;
+			sourceTree = "<group>";
+		};
+		74E2F3E52F0EBBCB0077B7C4 /* DailyCheckIn */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3E32F0EBBCB0077B7C4 /* DailyCheckInView.swift */,
+				74E2F3E42F0EBBCB0077B7C4 /* DailyCheckInViewModel.swift */,
+			);
+			path = DailyCheckIn;
+			sourceTree = "<group>";
+		};
+		74E2F3E92F0EBBCB0077B7C4 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3E62F0EBBCB0077B7C4 /* BullChargeView.swift */,
+				74E2F3E72F0EBBCB0077B7C4 /* DashboardView.swift */,
+				74E2F3E82F0EBBCB0077B7C4 /* DashboardViewModel.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		74E2F3EC2F0EBBCB0077B7C4 /* GoalCreator */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3EA2F0EBBCB0077B7C4 /* GoalCreatorView.swift */,
+				74E2F3EB2F0EBBCB0077B7C4 /* GoalCreatorViewModel.swift */,
+			);
+			path = GoalCreator;
+			sourceTree = "<group>";
+		};
+		74E2F3EE2F0EBBCB0077B7C4 /* GoalDetail */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3ED2F0EBBCB0077B7C4 /* GoalDetailView.swift */,
+			);
+			path = GoalDetail;
+			sourceTree = "<group>";
+		};
+		74E2F3F12F0EBBCB0077B7C4 /* GoalList */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3EF2F0EBBCB0077B7C4 /* GoalListView.swift */,
+				74E2F3F02F0EBBCB0077B7C4 /* GoalListViewModel.swift */,
+			);
+			path = GoalList;
+			sourceTree = "<group>";
+		};
+		74E2F3F52F0EBBCB0077B7C4 /* LoadingView */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3F22F0EBBCB0077B7C4 /* CheckLink.swift */,
+				74E2F3F32F0EBBCB0077B7C4 /* InternetViewController.swift */,
+				74E2F3F42F0EBBCB0077B7C4 /* LoaderViewController.swift */,
+			);
+			path = LoadingView;
+			sourceTree = "<group>";
+		};
+		74E2F3F72F0EBBCB0077B7C4 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3F62F0EBBCB0077B7C4 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		74E2F3F92F0EBBCB0077B7C4 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3F82F0EBBCB0077B7C4 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		74E2F3FC2F0EBBCB0077B7C4 /* Statistics */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3FA2F0EBBCB0077B7C4 /* StatisticsView.swift */,
+				74E2F3FB2F0EBBCB0077B7C4 /* StatisticsViewModel.swift */,
+			);
+			path = Statistics;
+			sourceTree = "<group>";
+		};
+		74E2F3FE2F0EBBCB0077B7C4 /* Victory */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3FD2F0EBBCB0077B7C4 /* VictoryView.swift */,
+			);
+			path = Victory;
+			sourceTree = "<group>";
+		};
+		74E2F3FF2F0EBBCB0077B7C4 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3DF2F0EBBCB0077B7C4 /* Achievements */,
+				74E2F3E22F0EBBCB0077B7C4 /* Challenges */,
+				74E2F3E52F0EBBCB0077B7C4 /* DailyCheckIn */,
+				74E2F3E92F0EBBCB0077B7C4 /* Dashboard */,
+				74E2F3EC2F0EBBCB0077B7C4 /* GoalCreator */,
+				74E2F3EE2F0EBBCB0077B7C4 /* GoalDetail */,
+				74E2F3F12F0EBBCB0077B7C4 /* GoalList */,
+				74E2F3F52F0EBBCB0077B7C4 /* LoadingView */,
+				74E2F3F72F0EBBCB0077B7C4 /* Onboarding */,
+				74E2F3F92F0EBBCB0077B7C4 /* Settings */,
+				74E2F3FC2F0EBBCB0077B7C4 /* Statistics */,
+				74E2F3FE2F0EBBCB0077B7C4 /* Victory */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		74E2F40A2F0EBBCB0077B7C4 /* BullCharge */ = {
+			isa = PBXGroup;
+			children = (
+				74E2F3C32F0EBBCB0077B7C4 /* Coordinator */,
+				74E2F3DC2F0EBBCB0077B7C4 /* Core */,
+				74E2F3FF2F0EBBCB0077B7C4 /* Modules */,
+				74E2F4002F0EBBCB0077B7C4 /* AppDelegate.swift */,
+				74E2F4012F0EBBCB0077B7C4 /* Assets.xcassets */,
+				74E2F4022F0EBBCB0077B7C4 /* ContentView.swift */,
+				74E2F4032F0EBBCB0077B7C4 /* Info.plist */,
+				74E2F4052F0EBBCB0077B7C4 /* LaunchScreen.storyboard */,
+				74E2F4072F0EBBCB0077B7C4 /* Main.storyboard */,
+				74E2F4082F0EBBCB0077B7C4 /* SceneDelegate.swift */,
+				74E2F4092F0EBBCB0077B7C4 /* ViewController.swift */,
+			);
+			path = BullCharge;
+			sourceTree = "<group>";
+		};
+		90E6A25420140626463A55FB /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				5821ED212BB1DEACB9E088E7 /* Pods-BullCharge.debug.xcconfig */,
+				9AA03DA4FE00B5A22B5A5B34 /* Pods-BullCharge.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		74E2F2342F0E59C70077B7C4 /* BullCharge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 74E2F2482F0E59C90077B7C4 /* Build configuration list for PBXNativeTarget "BullCharge" */;
+			buildPhases = (
+				4993EA1720AC03D06EC0B918 /* [CP] Check Pods Manifest.lock */,
+				74E2F2312F0E59C70077B7C4 /* Sources */,
+				74E2F2322F0E59C70077B7C4 /* Frameworks */,
+				74E2F2332F0E59C70077B7C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BullCharge;
+			productName = BullCharge;
+			productReference = 74E2F2352F0E59C70077B7C4 /* BullCharge.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		74E2F22D2F0E59C70077B7C4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					74E2F2342F0E59C70077B7C4 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 74E2F2302F0E59C70077B7C4 /* Build configuration list for PBXProject "BullCharge" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 74E2F22C2F0E59C70077B7C4;
+			productRefGroup = 74E2F2362F0E59C70077B7C4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				74E2F2342F0E59C70077B7C4 /* BullCharge */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		74E2F2332F0E59C70077B7C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74E2F40B2F0EBBCB0077B7C4 /* Assets.xcassets in Resources */,
+				74E2F40D2F0EBBCB0077B7C4 /* LaunchScreen.storyboard in Resources */,
+				74E2F40E2F0EBBCB0077B7C4 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		4993EA1720AC03D06EC0B918 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-BullCharge-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		74E2F2312F0E59C70077B7C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74E2F40F2F0EBBCB0077B7C4 /* AppCoordinator.swift in Sources */,
+				74E2F4102F0EBBCB0077B7C4 /* DailyChargeEntity+CoreDataClass.swift in Sources */,
+				74E2F4112F0EBBCB0077B7C4 /* DailyChargeEntity+CoreDataProperties.swift in Sources */,
+				74E2F4122F0EBBCB0077B7C4 /* GoalEntity+CoreDataClass.swift in Sources */,
+				74E2F4132F0EBBCB0077B7C4 /* GoalEntity+CoreDataProperties.swift in Sources */,
+				74E2F4142F0EBBCB0077B7C4 /* BullChargeModel.xcdatamodeld in Sources */,
+				74E2F4152F0EBBCB0077B7C4 /* CoreDataStack.swift in Sources */,
+				74E2F4162F0EBBCB0077B7C4 /* DataService.swift in Sources */,
+				74E2F4172F0EBBCB0077B7C4 /* Achievement.swift in Sources */,
+				74E2F4182F0EBBCB0077B7C4 /* Challenge.swift in Sources */,
+				74E2F4192F0EBBCB0077B7C4 /* DailyCharge.swift in Sources */,
+				74E2F41A2F0EBBCB0077B7C4 /* Goal.swift in Sources */,
+				74E2F41B2F0EBBCB0077B7C4 /* Statistics.swift in Sources */,
+				74E2F41C2F0EBBCB0077B7C4 /* UserLevel.swift in Sources */,
+				74E2F41D2F0EBBCB0077B7C4 /* BullAnimationEngine.swift in Sources */,
+				74E2F41E2F0EBBCB0077B7C4 /* ChargeCalculator.swift in Sources */,
+				74E2F41F2F0EBBCB0077B7C4 /* GameService.swift in Sources */,
+				74E2F4202F0EBBCB0077B7C4 /* NotificationService.swift in Sources */,
+				74E2F4212F0EBBCB0077B7C4 /* StatisticsService.swift in Sources */,
+				74E2F4222F0EBBCB0077B7C4 /* ColorPalette.swift in Sources */,
+				74E2F4232F0EBBCB0077B7C4 /* AchievementsView.swift in Sources */,
+				74E2F4242F0EBBCB0077B7C4 /* AchievementsViewModel.swift in Sources */,
+				74E2F4252F0EBBCB0077B7C4 /* ChallengesView.swift in Sources */,
+				74E2F4262F0EBBCB0077B7C4 /* ChallengesViewModel.swift in Sources */,
+				74E2F4272F0EBBCB0077B7C4 /* DailyCheckInView.swift in Sources */,
+				74E2F4282F0EBBCB0077B7C4 /* DailyCheckInViewModel.swift in Sources */,
+				74E2F4292F0EBBCB0077B7C4 /* BullChargeView.swift in Sources */,
+				74E2F42A2F0EBBCB0077B7C4 /* DashboardView.swift in Sources */,
+				74E2F42B2F0EBBCB0077B7C4 /* DashboardViewModel.swift in Sources */,
+				74E2F42C2F0EBBCB0077B7C4 /* GoalCreatorView.swift in Sources */,
+				74E2F42D2F0EBBCB0077B7C4 /* GoalCreatorViewModel.swift in Sources */,
+				74E2F42E2F0EBBCB0077B7C4 /* GoalDetailView.swift in Sources */,
+				74E2F42F2F0EBBCB0077B7C4 /* GoalListView.swift in Sources */,
+				74E2F4302F0EBBCB0077B7C4 /* GoalListViewModel.swift in Sources */,
+				74E2F4312F0EBBCB0077B7C4 /* CheckLink.swift in Sources */,
+				74E2F4322F0EBBCB0077B7C4 /* InternetViewController.swift in Sources */,
+				74E2F4332F0EBBCB0077B7C4 /* LoaderViewController.swift in Sources */,
+				74E2F4342F0EBBCB0077B7C4 /* OnboardingView.swift in Sources */,
+				74E2F4352F0EBBCB0077B7C4 /* SettingsView.swift in Sources */,
+				74E2F4362F0EBBCB0077B7C4 /* StatisticsView.swift in Sources */,
+				74E2F4372F0EBBCB0077B7C4 /* StatisticsViewModel.swift in Sources */,
+				74E2F4382F0EBBCB0077B7C4 /* VictoryView.swift in Sources */,
+				74E2F4392F0EBBCB0077B7C4 /* AppDelegate.swift in Sources */,
+				74E2F43A2F0EBBCB0077B7C4 /* ContentView.swift in Sources */,
+				74E2F43B2F0EBBCB0077B7C4 /* SceneDelegate.swift in Sources */,
+				74E2F43C2F0EBBCB0077B7C4 /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		74E2F4052F0EBBCB0077B7C4 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				74E2F4042F0EBBCB0077B7C4 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		74E2F4072F0EBBCB0077B7C4 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				74E2F4062F0EBBCB0077B7C4 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		74E2F2492F0E59C90077B7C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5821ED212BB1DEACB9E088E7 /* Pods-BullCharge.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BullCharge/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "BullsGet Charge";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kha.b8llsg3tchr1g;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		74E2F24A2F0E59C90077B7C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9AA03DA4FE00B5A22B5A5B34 /* Pods-BullCharge.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BullCharge/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "BullsGet Charge";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kha.b8llsg3tchr1g;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		74E2F24B2F0E59C90077B7C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		74E2F24C2F0E59C90077B7C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		74E2F2302F0E59C70077B7C4 /* Build configuration list for PBXProject "BullCharge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				74E2F24B2F0E59C90077B7C4 /* Debug */,
+				74E2F24C2F0E59C90077B7C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		74E2F2482F0E59C90077B7C4 /* Build configuration list for PBXNativeTarget "BullCharge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				74E2F2492F0E59C90077B7C4 /* Debug */,
+				74E2F24A2F0E59C90077B7C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		74E2F3C92F0EBBCB0077B7C4 /* BullChargeModel.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+			);
+			path = BullChargeModel.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 74E2F22D2F0E59C70077B7C4 /* Project object */;
+}
